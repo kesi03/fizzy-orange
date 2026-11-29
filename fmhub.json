@@ -1,0 +1,11 @@
+{
+  "what": "An SFZ sample player for VIBE FM: a sine demo boots immediately, then the Editor can drop in a ZIP of SFZ files and audio. Plays up to 32 voices from keys, pads, MIDI or a DAW and ships four example instrument packages.",
+  "author": "Kester Simm",
+  "kinds": [
+    "synth"
+  ],
+  "cheat": "https://github.com/kesi03/fizzy-orange/blob/main/fizzy-orange.cheat.html",
+  "image": "docs/card.png",
+  "color": "#FFB300",
+  "sounds": "licensed: sfzinstruments jRhodes3c and jRhodes3d samples CC BY 4.0, SteelDrum public domain, Osiris Piano CC0, SSO CC Sampling Plus 1.0; example packages only"
+}
