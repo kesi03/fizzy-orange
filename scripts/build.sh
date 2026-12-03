@@ -11,6 +11,6 @@ if [ -f scripts/fetch-sdk.sh ]; then
 fi
 
 sh sdk/tools/build.sh ../firmware/fizzy-orange
-python3 scripts/package.py
+python scripts/package.py
 node sdk/tools/vibe-check.mjs sdk/build/fizzy-orange.wasm \
   --manifest firmware/fizzy-orange/firmware.json --seconds 5

@@ -22,7 +22,7 @@ $env:ZIG = $zig
 Push-Location (Join-Path $root 'sdk')
 try {
   sh tools/build.sh ../firmware/fizzy-orange
-  python3 scripts/package.py
+  python ../scripts/package.py
   if ($LASTEXITCODE -ne 0) { throw "licence packaging failed" }
   if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 } finally {
